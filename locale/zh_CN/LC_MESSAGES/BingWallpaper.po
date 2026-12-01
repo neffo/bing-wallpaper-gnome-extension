@@ -348,7 +348,7 @@ msgstr "下一次刷新"
 
 #: extension.js:323
 msgid "Last refresh"
-msgstr "下一次刷新"
+msgstr "上一次刷新"
 
 #: extension.js:326
 msgid "Next shuffle"
